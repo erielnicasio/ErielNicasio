@@ -1,93 +1,47 @@
-<h1 align="center">👋 ¡Hola! Soy Eriel Nicasio</h1>
+<h1 align="center">¡Hola! Soy Eriel Nicasio 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=2E9AFE&center=true&vCenter=true&width=600&lines=Desarrollador+Web+Full+Stack+🚀;Apasionado+por+la+Ciberseguridad+🔐;Construyendo+soluciones+reales+con+código;Dominicano+🇩🇴" alt="Typing SVG" />
+  Estudiante de Sistemas Computacionales y desarrollador en formación.<br>
+  Creo soluciones digitales, desarrollo aplicaciones web y convierto ideas en proyectos funcionales.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/erielnicasio?style=for-the-badge&logo=github&color=2E9AFE" />
-  <img src="https://img.shields.io/github/stars/erielnicasio?style=for-the-badge&logo=github&color=f39c12" />
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=erielnicasio.ErielNicasio&style=for-the-badge&color=1abc9c" />
+  <a href="https://www.linkedin.com/in/eriel-nicasio-a15bb33b2/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:erielnicasiomoreno@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"/></a>
 </p>
 
 ---
 
-## 🧠 Sobre Mí
+## 🚀 Proyectos destacados
 
-💻 Soy un **Desarrollador Web Full Stack** enfocado en crear soluciones eficientes, seguras y escalables.  
-🔐 Me interesa profundamente la **ciberseguridad, optimización de sistemas y análisis técnico**.  
-🚀 Me motiva transformar ideas en productos digitales reales.
-
-- 🏢 Administrador en **Geisy Comercial**
-- 🎓 Formación técnica en **Desarrollo Web, Bases de Datos y Sistemas Informáticos**
-- 📍 Higüey, República Dominicana 🇩🇴
-- ⚡ Mentalidad de mejora continua
-- 🔎 Siempre buscando vulnerabilidades, mejoras y nuevas tecnologías
+| Proyecto | Descripción | Enlace |
+|---|---|---|
+| **Ayuda a un tercero** | Proyecto propio desarrollado de forma independiente. | [Ver repositorio](https://github.com/erielnicasio/ayuda-a-un-tercero) |
+| **Sitio Monte Plata** | Sitio web municipal con estructura organizada, recursos visuales, documentación y preparación para despliegue. | _Enlace público pendiente_ |
+| **Biblioteca Digital Escolar** | Plataforma web de biblioteca escolar con catálogo, categorías, autores, reseñas, registro e inicio de sesión (PHP + MySQL). | _Enlace público pendiente_ |
+| **Burger King Chatbot** | Chatbot desarrollado **para una compañera**; el repositorio pertenece a su cuenta. | [Ver repositorio](https://github.com/nicomoreno02/burger-king-chatbot) |
 
 ---
 
-## 🛠️ Tecnologías & Herramientas
+## 🛠️ Tecnologías
 
-### 🚀 Frontend
 <p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40"/>
-</p>
-
-### 🧩 Backend
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/>
-</p>
-
-### 🗄️ Bases de Datos
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40"/>
-</p>
-
-### 🛠️ Herramientas
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-plain.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40" alt="HTML5"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40" alt="CSS3"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" alt="JavaScript"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="40" alt="PHP"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" alt="Python"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="40" alt="MySQL"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" alt="Git"/>
 </p>
 
 ---
 
-## 📊 Estadísticas
+## 💡 Intereses
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=erielnicasio&show_icons=true&theme=algolia&hide_border=true" height="160"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=erielnicasio&theme=algolia&hide_border=true" height="160"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=erielnicasio&layout=compact&theme=algolia&hide_border=true"/>
-</p>
-
----
-
-## 🎯 Objetivo 2026
-
-✔ Construir proyectos SaaS reales  
-✔ Especializarme en Ciberseguridad  
-✔ Generar ingresos con tecnología  
-✔ Crear mi propia marca digital  
-
----
-
-## 🤝 Conectemos
-
-<p align="center">
-  <a href="mailto:erielnicasiomoreno@email.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/eriel-nicasio-a15bb33b2/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>``
-</p>
+- Desarrollo de software y aplicaciones web
+- Inteligencia artificial y automatización
+- Soluciones digitales y tecnología
 
 ---
 
