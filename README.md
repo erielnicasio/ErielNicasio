@@ -7,6 +7,7 @@
 Desarrollo proyectos web y soluciones digitales combinando formación técnica, aprendizaje continuo y experiencia en operaciones, facturación de seguros y servicio al cliente.
 
 <p>
+  <a href="https://nicasio-studio.netlify.app/"><img src="https://img.shields.io/badge/Nicasio_Studio-Páginas_web_y_facturación-1f6feb?style=for-the-badge" alt="Nicasio Studio"/></a>
   <a href="https://erielnicasio.github.io/"><img src="https://img.shields.io/badge/Portafolio-Visitar-26372e?style=for-the-badge" alt="Portafolio"/></a>
   <a href="mailto:erielnicasiomoreno@gmail.com"><img src="https://img.shields.io/badge/Correo-Contactar-6b7280?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"/></a>
   <a href="https://github.com/erielnicasio"><img src="https://img.shields.io/badge/GitHub-erielnicasio-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
@@ -17,6 +18,8 @@ Desarrollo proyectos web y soluciones digitales combinando formación técnica, 
 ---
 
 ## Sobre mí
+
+Fundador de **[Nicasio Studio](https://nicasio-studio.netlify.app/)**: páginas web, tiendas online y sistemas de facturación (Windows, web y e-CF) para negocios en República Dominicana.
 
 Soy estudiante de Ingeniería en Sistemas Computacionales en la Universidad Tecnológica de Santiago (UTESA) y Técnico en Desarrollo de Software. Me interesa construir aplicaciones y herramientas que respondan a necesidades concretas, aprender nuevas tecnologías y mejorar la calidad de cada proyecto.
 
